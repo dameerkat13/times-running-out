@@ -15,7 +15,7 @@ function updateClock() {
 }
 
 // Update every second
-setInterval(updateClock, 1000);
+setInterval(updateClock, 500);
 
 // Run immediately on load
 updateClock();
