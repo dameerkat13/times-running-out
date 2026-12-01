@@ -15,7 +15,7 @@ body
     gap: 30px;
     padding: 20px;
 
-    background-color: black;
+    background-color: #0b0b0d;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -27,7 +27,7 @@ h1
     font-family: 'Monaspace Neon Frozen Medium', monospace;
     font-size: 36px;
     text-align: center;
-    color: #ffffff;
+    color: #f3f3f1;
 }
 
 p 
@@ -35,7 +35,7 @@ p
     font-family: 'Monaspace Neon Frozen Medium', monospace;
     font-size: 18px;
     text-align: center;
-    color: #ffffff;
+    color: #f3f3f1;
 }
 
 .back-link
@@ -47,11 +47,11 @@ p
        
     margin-top: 20px;
     margin-bottom: 20px;
-    font-family: 'Harrington', sans-serif;
+    font-family: 'Monaspace Neon Frozen Medium', monospace;
     font-size: 18px;
-    color: #ffffff;
+    color: #f3f3f1;
     text-decoration: none;
-    text-shadow: 3px 3px 5px #ffffff;
+    text-shadow: 3px 3px 5px #f3f3f1;
 }
 
 img 
@@ -62,4 +62,31 @@ img
     display: block;
     margin-left: auto;
     margin-right: auto;
+    outline: 2px solid #f2a541;
+}
+
+#profile-content 
+{    
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    flex-direction: column;   
+    justify-content: center;
+    
+    gap: 30px;
+    padding: 20px;
+    width: 90%;
+    height: auto;
+
+    background-color: #2b2d3130;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    outline: 2px solid #f2a54150;
 }
