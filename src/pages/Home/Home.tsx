@@ -1,3 +1,3 @@
 export default function Home() {
-  return <h1>Welcome</h1>;
+  return (<Div><Link to="../About/About.tsx"><h1>Welcome</h1></Link></Div>);
 }
