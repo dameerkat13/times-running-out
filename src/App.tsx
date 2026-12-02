@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import Particles from "./components/Background/Particles";
 import Navbar from "./components/NavBar/NavBar";
 import Home from "./pages/Home/Home";
-//import About from "./pages/About/About";
+import About from "./pages/About/About";
 
 export default function App() {
   return (
@@ -42,7 +42,7 @@ export default function App() {
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
-          {/*<Route path="/about" element={<About />} /> */}
+          <Route path="/about" element={<About />} />
         </Routes>
       </main>
     </>
