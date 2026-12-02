@@ -1,6 +1,6 @@
 import "./About.css"
 import Aamir from "../../assets/Celestial Hiker Engraving.png"
-
+import Dario from "../../assets/Weaver.jpeg"
 export default function About() {
   return (
     <body>
@@ -15,6 +15,7 @@ export default function About() {
             </div>    
 
             <div id="profile-Dario">
+                <img src={Dario} alt="Image of Aamir"/>
                 <p>Hi, I am Dario</p>
             </div>
         </div>
