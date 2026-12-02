@@ -1,0 +1,10 @@
+{
+    "aamir":{
+        "name": "Aamir",
+        "description":"Dispises Dario's loathing for rasins."
+    },
+    "dario":{
+        "name": "Dario",
+        "description": "Loathes rasins."
+    }
+}
