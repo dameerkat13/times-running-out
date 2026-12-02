@@ -16,7 +16,7 @@ export default function About() {
 
             <div id="profile-Dario">
                 <img src={Dario} alt="Image of Aamir"/>
-                <p>Hi, I am Dario</p>
+                <p>Hi, I am Dario</p>                
             </div>
         </div>
     </body>
