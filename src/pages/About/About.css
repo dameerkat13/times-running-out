@@ -14,6 +14,24 @@ img{
     box-sizing: border-box;
 }
 
+#about-us 
+{    
+    display: flex;    
+
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    flex-direction: column;   
+    justify-content: center;
+    
+    gap: 30px;
+    padding: 20px;
+    width: 40%;
+    height: auto;  
+    
+    background-color: var(--forest);
+}
+
 #profile-Aamir 
 {    
     display: flex;    
