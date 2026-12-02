@@ -8,7 +8,7 @@
   width: 95%;
   margin: 1rem auto 0;
   padding: 1rem 2rem;
-  background-color: color-mix(in srgb, var(--forest) 85%, transparent);
+  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
   border-radius: 5px;
 }
 
@@ -31,10 +31,10 @@
   left: 0;
   right: 0;
   bottom: -1rem;
-  height: 3px;
+  height: 1px;
   background-color: var(--tangerine);
   opacity: 0;
-  transition: opacity 0.2s ease;
+  transition: opacity 0.1s ease;
 }
 
 .navbar a:hover,
