@@ -2,16 +2,22 @@ img{
     width: 200px;
     height: 200px;
     border-radius: 100px;
+    border-width: 2px;
+    border-color: var(--tangerine);
 }
 
 #profile-wrap {
+    position: sticky;
+    top: 1rem;
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-
-    width: 100%;
+    align-items: center;
+    margin: 1rem auto 0;
+    padding: 1rem 2rem;
+    width: 95%;
     padding: 20px;
     box-sizing: border-box;
+    
 }
 
 #about-us 
@@ -30,6 +36,7 @@ img{
     height: auto;  
     
     background-color: var(--forest);
+    border-radius: 5px;
 }
 
 #profile-Aamir 
@@ -48,6 +55,7 @@ img{
     height: auto;  
     
     background-color: var(--forest);
+    border-radius: 5px;
 }
 
 #profile-Dario
@@ -66,4 +74,5 @@ img{
     height: auto;  
     
     background-color: var(--forest);
+    border-radius: 5px;
 }
