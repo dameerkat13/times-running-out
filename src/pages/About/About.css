@@ -1,0 +1,51 @@
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+
+#profile-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#profile-Aamir 
+{    
+    display: flex;    
+
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    flex-direction: column;   
+    justify-content: center;
+    
+    gap: 30px;
+    padding: 20px;
+    width: 20%;
+    height: auto;  
+    
+    background-color: var(--forest);
+}
+
+#profile-Dario
+{    
+    display: flex;    
+
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    flex-direction: column;   
+    justify-content: center;
+    
+    gap: 30px;
+    padding: 20px;
+    width: 20%;
+    height: auto;  
+    
+    background-color: var(--forest);
+}
