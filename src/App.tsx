@@ -5,8 +5,36 @@ export default function App() {
   return (
     <>
       <div className="background">
-        <Particles />
+        <Particles
+          particleColors={["#2b2d31", "#f2a541", "#f3f3f1"]}
+          particleCount={500}
+          particleSpread={3}
+          speed={0.1}
+          particleBaseSize={30}
+          glow={0.1}
+          twinkle={0.3}
+          moveParticlesOnHover
+          hoverEffect="attract"
+          sizeRandomness={1}
+          shape="circle"
+          depthOfField={0}
+          connections={false}
+          connectionDistance={110}
+          particleHoverFactor={0.3}
+          hoverRadius={75}
+          drift="down"
+          driftSpeed={0.01}
+          alphaParticles
+          disableRotation={false}
+          cameraDistance={25}
+          variation={0}
+          opacity={1}
+          clickBurst={false}
+          intro
+          lightMode={false}
+        />
       </div>
+
       <main className="content">
         <Home />
       </main>
