@@ -1,5 +1,8 @@
+import { Routes, Route } from "react-router-dom";
 import Particles from "./components/Background/Particles";
+import Navbar from "./components/NavBar/NavBar";
 import Home from "./pages/Home/Home";
+//import About from "./pages/About/About";
 
 export default function App() {
   return (
@@ -36,7 +39,11 @@ export default function App() {
       </div>
 
       <main className="content">
-        <Home />
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          {/*<Route path="/about" element={<About />} /> */}
+        </Routes>
       </main>
     </>
   );
