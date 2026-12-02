@@ -1,8 +1,8 @@
 :root {
-  --color-1: #0b0b0d;
-  --color-2: #2b2d31;
-  --color-3: #f2a541;
-  --color-4: #f3f3f1;
+  --black: #0b0b0d;
+  --forest: #2b2d31;
+  --tangerine: #f2a541;
+  --ivory: #f3f3f1;
 }
 
 .background {
@@ -16,8 +16,8 @@
 }
 
 body {
-  background-color: var(--color-1);
-  color: var(--color-4);
+  background-color: var(--black);
+  color: var(--ivory);
   font-family: "Monaspace Neon Frozen", monospace;
   
 }
