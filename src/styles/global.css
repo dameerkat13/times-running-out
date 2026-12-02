@@ -1,3 +1,10 @@
+:root {
+  --color-1: #0b0b0d;
+  --color-2: #2b2d31;
+  --color-3: #f2a541;
+  --color-4: #f3f3f1;
+}
+
 .background {
   position: fixed;
   inset: 0;
@@ -9,7 +16,10 @@
 }
 
 body {
-  background-color: #0d0b0b;
+  background-color: var(--color-1);
+  color: var(--color-4);
+  font-family: "Monaspace Neon Frozen", monospace;
+  
 }
 
 @font-face {
