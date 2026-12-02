@@ -1,20 +1,34 @@
 import { NavLink } from "react-router-dom";
-import "./NavBar.css";
+import SplitFlapText from "../SplitFlapText/SplitFlapText";
+import "./Navbar.css";
 
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <span className="navbar-brand">Times Running Out</span>
+      <div className="navbar-brand">
+        <SplitFlapText
+          words={["TIMES RUNNING OUT", "T1M3S RUNN1N6 0U7", "Times Running Out"]}
+          flipDuration={0.3}
+          stagger={0.05}
+          charset="alphanumeric"
+          flipsPerChar={4}
+          order="center"
+          align="left"
+          tileStyle="minimal"
+          tileColor="var(--forest)"
+          textColor="var(--ivory)"
+          glare={0}
+          depth={0.6}
+          tileRadius={8}
+          gap={1}
+          fontSize={16}
+          padTo={17}
+          intro
+        />
+      </div>
       <ul className="navbar-links">
-        <li>
-          <NavLink to="/" end>
-            Home
-          </NavLink>
-        </li>
-
-        <li>
-          <NavLink to="/about">About</NavLink>
-        </li>
+        <li><NavLink to="/" end>Home</NavLink></li>
+        <li><NavLink to="/about">About</NavLink></li>
       </ul>
     </nav>
   );
