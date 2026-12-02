@@ -11,3 +11,11 @@
 body {
   background-color: #0d0b0b;
 }
+
+@font-face {
+  font-family: "Monaspace Neon Frozen";
+  src: url("MonaspaceNeon-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
