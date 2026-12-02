@@ -7,7 +7,11 @@ export default function Navbar() {
     <nav className="navbar">
       <div className="navbar-brand">
         <SplitFlapText
-          words={["TIMES RUNNING OUT", "T1M3S RUNN1N6 0U7", "Times Running Out"]}
+          words={[
+            "TIMES RUNNING OUT",
+            "T1M3S RUNN1N6 0U7",
+            "Times Running Out",
+          ]}
           flipDuration={0.3}
           stagger={0.05}
           charset="alphanumeric"
@@ -23,12 +27,22 @@ export default function Navbar() {
           gap={1}
           fontSize={16}
           padTo={17}
+          style={{
+            fontFamily: "inherit",
+            fontWeight: "inherit",
+          }}
           intro
         />
       </div>
       <ul className="navbar-links">
-        <li><NavLink to="/" end>Home</NavLink></li>
-        <li><NavLink to="/about">About</NavLink></li>
+        <li>
+          <NavLink to="/" end>
+            Home
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/about">About</NavLink>
+        </li>
       </ul>
     </nav>
   );
