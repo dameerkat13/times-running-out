@@ -7,6 +7,7 @@ export default function Home() {
     <div className="div-welcome">
       <SplitFlapText
         words={["WELCOME", "HELLO THERE", "W3LC0M3"]}
+        cycleDelay={10000}
         flipDuration={0.3}
         stagger={0.05}
         charset="alphanumeric"
