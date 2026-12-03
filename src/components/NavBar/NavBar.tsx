@@ -15,9 +15,9 @@ export default function Navbar() {
           flipDuration={0.3}
           stagger={0.05}
           charset="alphanumeric"
-          flipsPerChar={4}
-          order="center"
-          align="left"
+          flipsPerChar={5}
+          order="random"
+          align="center"
           tileStyle="minimal"
           tileColor="var(--forest)"
           textColor="var(--ivory)"

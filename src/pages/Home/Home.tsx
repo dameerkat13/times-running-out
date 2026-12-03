@@ -1,11 +1,33 @@
-import { Link } from "react-router-dom";
+//import { Link } from "react-router-dom";
+import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
+import "./Home.css";
 
 export default function Home() {
   return (
-    <div>
-      <Link to="/about">
-        <h1>Welcome</h1>
-      </Link>
+    <div className="div-welcome">
+      <SplitFlapText
+        words={["WELCOME", "HELLO THERE", "W3LC0M3"]}
+        flipDuration={0.3}
+        stagger={0.05}
+        charset="alphanumeric"
+        flipsPerChar={5}
+        order="random"
+        align="center"
+        tileStyle="minimal"
+        tileColor="var(--black)"
+        textColor="var(--ivory)"
+        glare={0}
+        depth={0.6}
+        tileRadius={8}
+        gap={1}
+        fontSize={42}
+        padTo={17}
+        style={{
+          fontFamily: "inherit",
+          fontWeight: "inherit",
+        }}
+        intro
+      />
     </div>
   );
 }

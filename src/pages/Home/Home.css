@@ -1,0 +1,6 @@
+.div-welcome {
+  display: flex;
+  justify-content: center;
+  width: 95%;
+  margin: 4rem auto 4rem;
+}
