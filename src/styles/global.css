@@ -61,7 +61,7 @@ a:hover {
 .div-page-heading {
   display: flex;
   justify-content: center;
-  width: 90%;
+  width: 80%;
   margin: 4rem auto 4rem;
 }
 
@@ -69,7 +69,7 @@ a:hover {
   display: flex;
   gap: 1rem;
   justify-content: center;
-  width: 90%;
+  width: 80%;
   margin: 0 auto 1rem;
   border-radius: 5px;
 }
@@ -77,6 +77,7 @@ a:hover {
 .div-small-content {
   flex: 1;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -84,4 +85,12 @@ a:hover {
   border-radius: 5px;
   box-sizing: border-box;
   padding: 1rem 1.5rem;
+}
+
+.div-stat > :first-child {
+  margin-bottom: -0.5rem;
+}
+
+.div-stat p {
+  margin: 0;
 }
