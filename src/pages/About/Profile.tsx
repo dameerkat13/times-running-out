@@ -1,3 +1,4 @@
+import "./Profile.css";
 import { useParams } from "react-router-dom";
 import { people } from "./People.ts";
 
@@ -13,7 +14,11 @@ export default function PersonDetails() {
     }
 
     return (
-        <div>
+        <div id= "board">
+            <img
+                src={person.image}                
+            />
+
             <h1>{person.name}</h1>            
 
             <p>{person.description}</p>

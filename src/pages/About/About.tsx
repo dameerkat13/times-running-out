@@ -6,13 +6,13 @@ export default function About() {
   return (
     
     <body>
+
       <div id="profile-wrap">
+
         <div id="profile-Aamir">
           <img src={Aamir} alt="Image of Aamir" />
           <p>Hi, I am Aamir</p>
-          <Link to={"/Profile/1"}>
-                        View Details
-                    </Link>
+          <Link to={"/Profile/1"}> View Details </Link>
         </div>
 
         <div id="about-us">
@@ -22,11 +22,11 @@ export default function About() {
         <div id="profile-Dario">
           <img src={Dario} alt="Image of Dario" />
           <p>Hi, I am Dario</p>
-          <Link to={"/Profile/2"}>
-                        View Details
-                    </Link>
+          <Link to={"/Profile/2"}> View Details </Link>
         </div>
+
       </div>
+
     </body>
     
   );
