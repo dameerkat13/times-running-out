@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Monaspace Neon Frozen";
-  src: url("/fonts/MonaspaceNeon-Medium.woff2") format("woff2");
+  src: url("./MonaspaceNeon-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -11,16 +11,19 @@
   --forest: #2b2d31;
   --tangerine: #f2a541;
   --ivory: #f3f3f1;
+  --forest-bg: color-mix(in srgb, var(--forest) 75%, transparent);
+  --radius: 5px;
+  --content-width: 80%;
 }
 
 html,
 body,
 #root {
   margin: 0;
-  min-height: 100%;
 }
 
 body {
+  min-height: 100dvh;
   background-color: var(--black);
   color: var(--ivory);
   font-family: "Monaspace Neon Frozen", monospace;
@@ -58,39 +61,38 @@ a:hover {
   position: relative;
 }
 
+.div-page-heading,
+.div-body-1 {
+  width: var(--content-width);
+  margin-inline: auto;
+}
+
 .div-page-heading {
   display: flex;
   justify-content: center;
-  width: 80%;
-  margin: 4rem auto 4rem;
+  margin-block: 4rem;
 }
 
 .div-body-1 {
   display: flex;
   gap: 1rem;
-  justify-content: center;
-  width: 80%;
-  margin: 0 auto 1rem;
-  border-radius: 5px;
+  margin-block: 0 1rem;
 }
 
 .div-small-content {
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  place-content: center;
   align-items: center;
+  gap: 0.25rem;
+  padding: 2rem;
   text-align: center;
-  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
-  border-radius: 5px;
-  box-sizing: border-box;
-  padding: 1rem 1.5rem;
+  background-color: var(--forest-bg);
+  border-radius: var(--radius);
 }
 
-.div-stat > :first-child {
-  margin-bottom: -0.5rem;
-}
-
-.div-stat p {
+.div-small-content p {
+  width: var(--content-width);
   margin: 0;
 }

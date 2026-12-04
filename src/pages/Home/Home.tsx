@@ -1,6 +1,6 @@
 //import { Link } from "react-router-dom";
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
-import Counter from "../../components/Counter/Counter"
+import Counter from "../../components/Counter/Counter";
 import "./Home.css";
 
 export default function Home() {
@@ -41,24 +41,42 @@ export default function Home() {
           </p>
         </div>
 
-        <div id="commit-monitor" className="div-small-content">
-          <Counter
-            value={1287}
-            fontSize={20}
-            fontWeight={600}
-            direction="auto"
-            duration={0.7}
-            bounce={0.2}
-            stagger={0.04}
-            fade={0.3}
-            gap={0}
-            decimals={0}
-            minDigits={1}
-            motionBlur
-            intro
-            tabular
-          />
-          <p>commits made</p>
+        <div id="commit-monitor" className="div-small-content div-stats">
+          <div className="stat">
+            <span className="stat-label">commits</span>
+            <Counter
+              value={1287}
+              fontSize={32}
+              fontWeight={600}
+              duration={0.7}
+              bounce={0.2}
+              stagger={0.04}
+              fade={0.3}
+              decimals={0}
+              motionBlur
+              intro
+              tabular
+            />
+            <span className="stat-sub">all time</span>
+          </div>
+
+          <div className="stat">
+            <span className="stat-label">projects</span>
+            <Counter
+              value={0}
+              fontSize={32}
+              fontWeight={600}
+              duration={0.7}
+              bounce={0.2}
+              stagger={0.04}
+              fade={0.3}
+              decimals={0}
+              motionBlur
+              intro
+              tabular
+            />
+            <span className="stat-sub">completed</span>
+          </div>
         </div>
       </div>
     </>
