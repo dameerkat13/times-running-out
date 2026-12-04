@@ -1,10 +1,10 @@
 import { useParams } from "react-router-dom";
-import { Person } from "./Profile.json";
+import { people } from "./Profile";
 
 export default function PersonDetails() {
     const { id } = useParams();
 
-    const person = Person.find(
+    const person = people.find(
         (p) => p.id === Number(id)
     );
 
