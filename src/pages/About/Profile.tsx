@@ -1,5 +1,5 @@
 import { useParams } from "react-router-dom";
-import { people } from "./Profile";
+import { people } from "./People.ts";
 
 export default function PersonDetails() {
     const { id } = useParams();
