@@ -1,15 +1,7 @@
-.div-welcome {
-  display: flex;
-  justify-content: center;
-  width: 90%;
-  margin: 4rem auto 4rem;
-}
-
 .div-body-1 {
   display: flex;
   justify-content: center;
   width: 90%;
   margin: 0 auto 1rem;
-  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
   border-radius: 5px;
 }

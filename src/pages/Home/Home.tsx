@@ -5,7 +5,7 @@ import "./Home.css";
 export default function Home() {
   return (
     <>
-      <div className="div-welcome">
+      <div className="div-page-heading">
         <SplitFlapText
           words={["WELCOME", "HELLO THERE", "W3LC0M3"]}
           cycleDelay={10000}
@@ -33,7 +33,13 @@ export default function Home() {
       </div>
 
       <div className="div-body-1">
-        <p>Body 1</p>
+        <div>
+
+        </div>
+
+        <div>
+          
+        </div>
       </div>
     </>
   );
