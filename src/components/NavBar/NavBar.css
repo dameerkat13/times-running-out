@@ -5,7 +5,7 @@
   align-items: center;
   justify-content: space-between;
   box-sizing: border-box;
-  width: 95%;
+  width: 90%;
   margin: 1rem auto 0;
   padding: 1rem 2rem;
   background-color: color-mix(in srgb, var(--forest) 75%, transparent);

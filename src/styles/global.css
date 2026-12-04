@@ -67,8 +67,19 @@ a:hover {
 
 .div-body-1 {
   display: flex;
+  gap: 1rem;
   justify-content: center;
   width: 90%;
   margin: 0 auto 1rem;
   border-radius: 5px;
+}
+
+.div-small-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
+  border-radius: 5px;
+  box-sizing: border-box;
+  padding: 1rem 1.5rem;
 }

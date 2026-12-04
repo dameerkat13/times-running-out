@@ -33,12 +33,12 @@ export default function Home() {
       </div>
 
       <div className="div-body-1">
-        <div>
-
+        <div id="website-description" className="div-small-content">
+          <p>A collection of our coding projects, showcasing our technical skills, development experience, and practical applications.</p>
         </div>
 
-        <div>
-          
+        <div id="commit-monitor" className="div-small-content">
+          <p>Hello</p>
         </div>
       </div>
     </>
