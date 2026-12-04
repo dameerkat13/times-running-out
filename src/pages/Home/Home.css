@@ -17,6 +17,8 @@
 
 .stat-label,
 .stat-sub {
+  display: flex;
+  align-items: center;
   font-size: 0.75rem;
   color: color-mix(in srgb, var(--ivory) 60%, transparent);
 }

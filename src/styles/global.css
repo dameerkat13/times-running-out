@@ -75,12 +75,13 @@ a:hover {
 
 .div-body-1 {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-block: 0 1rem;
 }
 
 .div-small-content {
-  flex: 1;
+  flex: 1 1 15rem;
   display: flex;
   flex-direction: column;
   place-content: center;
