@@ -4,31 +4,37 @@ import "./Home.css";
 
 export default function Home() {
   return (
-    <div className="div-welcome">
-      <SplitFlapText
-        words={["WELCOME", "HELLO THERE", "W3LC0M3"]}
-        cycleDelay={10000}
-        flipDuration={0.3}
-        stagger={0.05}
-        charset="alphanumeric"
-        flipsPerChar={5}
-        order="random"
-        align="center"
-        tileStyle="minimal"
-        tileColor="var(--black)"
-        textColor="var(--ivory)"
-        glare={0}
-        depth={0.6}
-        tileRadius={8}
-        gap={1}
-        fontSize={42}
-        padTo={17}
-        style={{
-          fontFamily: "inherit",
-          fontWeight: "inherit",
-        }}
-        intro
-      />
-    </div>
+    <>
+      <div className="div-welcome">
+        <SplitFlapText
+          words={["WELCOME", "HELLO THERE", "W3LC0M3"]}
+          cycleDelay={10000}
+          flipDuration={0.3}
+          stagger={0.05}
+          charset="alphanumeric"
+          flipsPerChar={5}
+          order="random"
+          align="center"
+          tileStyle="minimal"
+          tileColor="var(--black)"
+          textColor="var(--ivory)"
+          glare={0}
+          depth={0.6}
+          tileRadius={8}
+          gap={1}
+          fontSize={42}
+          padTo={17}
+          style={{
+            fontFamily: "inherit",
+            fontWeight: "inherit",
+          }}
+          intro
+        />
+      </div>
+
+      <div className="div-body-1">
+        <p>Body 1</p>
+      </div>
+    </>
   );
 }

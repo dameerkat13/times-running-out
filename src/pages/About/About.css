@@ -1,83 +1,64 @@
-img{
-    width: 150px;
-    height: 150px;
-    border-radius: 100px;
-    border-style: solid;
-    border-width: 2px;
-    border-color: var(--tangerine);
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: var(--tangerine);
 }
 
 #profile-wrap {
-    position: sticky;
-    top: 1rem;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-
-    margin: 1rem auto 0;    
-    
-    width: 95%;
-    padding: 20px;
-    box-sizing: border-box;
-    
+  position: sticky;
+  top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 1rem auto 0;
+  width: 95%;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
-#profile-Aamir 
-{    
-    display: flex;    
+#profile-Aamir {
+  display: flex;
+  align-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 
-    
-    align-content: flex-start;
-    align-items: center;
-    flex-direction: column;   
-    justify-content: center;
-    
-    gap: 30px;
-    padding: 20px;
-    width: 20%;
-    height: auto;  
-    
-    background-color: color-mix(in srgb, var(--forest) 75%, transparent);
-
-    border-radius: 5px;
+  gap: 30px;
+  padding: 20px;
+  width: 20%;
+  height: auto;
+  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
+  border-radius: 5px;
 }
 
-#about-us 
-{    
-    display: flex;    
+#about-us {
+  display: flex;
+  align-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  width: 40%;
+  height: auto;
 
-    
-    align-content: flex-start;
-    align-items: center;
-    flex-direction: column;   
-    justify-content: center;
-    
-    gap: 30px;
-    padding: 20px;
-    width: 40%;
-    height: auto;  
-    
-    background-color: color-mix(in srgb, var(--forest) 75%, transparent);
-    border-radius: 5px;
+  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
+  border-radius: 5px;
 }
 
-#profile-Dario
-{    
-    display: flex;    
-
-    
-    align-content: flex-start;
-    align-items: center;
-    flex-direction: column;   
-    justify-content: center;
-    
-    gap: 30px;
-    padding: 20px;
-    width: 20%;
-    height: auto;  
-    
-    background-color: color-mix(in srgb, var(--forest) 75%, transparent);
-
-    border-radius: 5px;
+#profile-Dario {
+  display: flex;
+  align-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  width: 20%;
+  height: auto;
+  background-color: color-mix(in srgb, var(--forest) 75%, transparent);
+  border-radius: 5px;
 }
