@@ -10,7 +10,8 @@
 }
 
 #profile-wrap img {
-  width: 150px;
+  width: 100%;
+  max-width: 150px;
   aspect-ratio: 1;
   object-fit: cover;
   border: 2px solid var(--tangerine);
