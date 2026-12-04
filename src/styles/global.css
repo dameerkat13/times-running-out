@@ -78,6 +78,8 @@ a:hover {
   flex: 1;
   display: flex;
   justify-content: center;
+  align-items: center;
+  text-align: center;
   background-color: color-mix(in srgb, var(--forest) 75%, transparent);
   border-radius: 5px;
   box-sizing: border-box;
