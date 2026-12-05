@@ -1,12 +1,8 @@
-//import { Link } from "react-router-dom";
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
 import Counter from "../../components/Counter/Counter";
 import "./Home.css";
-import "../../hooks/commitCount.ts"
-import { commitCount } from "../../hooks/commitCount.ts";
 
 export default function Home() {
-  const commits = commitCount("dameerkat13", "times-running-out")
   return (
     <>
       <div className="div-page-heading">
@@ -48,7 +44,7 @@ export default function Home() {
           <div className="stat">
             <span className="stat-label">commits</span>
             <Counter
-              value={commits ?? 0}
+              value={0}
               fontSize={32}
               fontWeight={600}
               duration={0.7}
