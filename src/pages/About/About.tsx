@@ -6,8 +6,16 @@ export default function About() {
   return (
     
     <body>
+      <div className="profile-wrap">
+      
+      <div id="about-us">
+          <p>Embark on a magical journy with us.</p>
+        </div>
 
-      <div id="profile-wrap">
+      </div>
+      
+
+      <div className="profile-wrap">
 
         <div id="profile-Aamir">
           <img src={Aamir} alt="Image of Aamir" />
@@ -15,9 +23,7 @@ export default function About() {
           <Link to={"/Profile/1"}> View Details </Link>
         </div>
 
-        <div id="about-us">
-          <p>Embark on a magical journy with us.</p>
-        </div>
+        
 
         <div id="profile-Dario">
           <img src={Dario} alt="Image of Dario" />
