@@ -81,6 +81,7 @@ a:hover {
 }
 
 .div-small-content {
+  box-sizing: border-box;
   flex: 1 1 15rem;
   display: flex;
   flex-direction: column;
