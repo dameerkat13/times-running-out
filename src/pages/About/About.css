@@ -40,3 +40,8 @@
 #about-us {
   width: 90%;
 }
+
+.div-page-heading {
+  flex-direction: column;
+  align-items: center;
+}
