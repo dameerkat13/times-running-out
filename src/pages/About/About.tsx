@@ -6,10 +6,10 @@ import { Link } from "react-router-dom";
 export default function About() {
   return (
     
-    <body>
+    <>
         <div className="div-page-heading">
         <SplitFlapText
-          words={["ABOUT", "WE SEE YOU", "@B0UT"]}
+          words={["ABOUT", "WE SEE YOU!", "@B0UT"]}
           cycleDelay={10000}
           flipDuration={0.3}
           stagger={0.05}
@@ -62,7 +62,7 @@ export default function About() {
 
       </div>
 
-    </body>
+    </>
     
   );
 }
