@@ -37,7 +37,7 @@ export default function About() {
 
       <div className="profile-wrap">
       
-        <div id="about-us" className="div-small-content">
+        <div className="div-small-content">
             <p>We are two friends that went to the same collage.</p>
         </div>
 
@@ -46,7 +46,7 @@ export default function About() {
 
       <div className="div-body-1">
 
-        <div id="profile-Aamir" className="div-small-content">
+        <div className="div-small-content">
           <img src={Aamir} alt="Image of Aamir" />
           <p>Hi, I am Aamir</p>
           <Link to={"/Profile/1"}> View Details </Link>
@@ -54,7 +54,7 @@ export default function About() {
 
         
 
-        <div id="profile-Dario" className="div-small-content">
+        <div className="div-small-content">
           <img src={Dario} alt="Image of Dario" />
           <p>Hi, I am Dario</p>
           <Link to={"/Profile/2"}> View Details </Link>
