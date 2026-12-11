@@ -9,9 +9,9 @@
   width: var(--content-width);
   margin: 1rem auto 0;
   padding: 1rem 2rem;
-  background-color: var(--forest-bg);
-  border-radius: var(--radius);
+  
   container-type: inline-size;
+  border-bottom: 1px solid var(--tangerine);
 }
 
 @container (max-width: 32rem) {

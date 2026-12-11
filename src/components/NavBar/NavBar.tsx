@@ -1,6 +1,6 @@
+import "./NavBar.css";
 import { NavLink } from "react-router-dom";
 import SplitFlapText from "../SplitFlapText/SplitFlapText";
-import "./Navbar.css";
 
 export default function Navbar() {
   return (

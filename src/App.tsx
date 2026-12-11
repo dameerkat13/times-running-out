@@ -41,8 +41,10 @@ export default function App() {
         />
       </div>
 
+      <Navbar />
+
       <main className="content">
-        <Navbar />
+        
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -50,6 +52,7 @@ export default function App() {
         </Routes>
         
       </main>
+      
       <Footer />
     </>
   );

@@ -1,7 +1,7 @@
 import "./Footer.css";
 import { NavLink } from "react-router-dom";
 import SplitFlapText from "../SplitFlapText/SplitFlapText";
-function Footer() {
+export default function Footer() {
     return (
         <footer className="footer">
             <div className="footer-content">
@@ -38,9 +38,9 @@ function Footer() {
                 </div>
 
                 <div className="footer-right">
-                    <a href="/">Home</a>
-                    <a href="/about">About</a>
-                    <a href="/contact">Contact</a>
+                    <NavLink to="/" end>Home</NavLink>
+                    <NavLink to="/about">About</NavLink>
+                    <NavLink to="contact">Contact</NavLink>        
                 </div>
 
             </div>
@@ -51,5 +51,3 @@ function Footer() {
         </footer>
     );
 }
-
-export default Footer;
