@@ -19,6 +19,7 @@
 html,
 body,
 #root {
+  min-height: 100%;
   margin: 0;
 }
 
@@ -27,6 +28,16 @@ body {
   background-color: var(--black);
   color: var(--ivory);
   font-family: "Monaspace Neon Frozen", monospace;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
 }
 
 button,

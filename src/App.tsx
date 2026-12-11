@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Particles from "./components/Background/Particles";
 import Navbar from "./components/NavBar/NavBar";
+import Footer from "./components/Footer/Footer";
 
 import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
@@ -47,7 +48,9 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/profile/:id" element={<Profile />} />
         </Routes>
+        
       </main>
+      <Footer />
     </>
   );
 }
