@@ -9,36 +9,13 @@
   padding: 1.25rem;
 }
 
-.profile-wrap img {
+.div-body-1 img {
   width: 100%;
   max-width: 150px;
   aspect-ratio: 1;
   object-fit: cover;
   border: 2px solid var(--tangerine);
   border-radius: 50%;
-}
-
-#profile-Aamir,
-#profile-Dario,
-#about-us {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 1.875rem;
-  padding: 1.25rem;
-  background-color: var(--forest-bg);
-  border-radius: var(--radius);
-}
-
-#profile-Aamir,
-#profile-Dario {
-  width: 40%;
-  margin: 2%;
-}
-
-#about-us {
-  width: 90%;
 }
 
 .div-page-heading {
