@@ -1,8 +1,23 @@
-import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
+import { useEffect, useState } from "react";
+
 import Counter from "../../components/Counter/Counter";
+import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
+import { getCommits, getNumCommits } from "../../hooks/commitCount";
+
 import "./Home.css";
 
 export default function Home() {
+  const [commitCount, setCommitCount] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    getCommits("dameerkat13", "times-running-out").then((commits) => {
+      if (!cancelled) {
+        setCommitCount(getNumCommits(commits));
+      }
+    });
+  }, []);
   return (
     <>
       <div className="div-page-heading">
@@ -44,7 +59,7 @@ export default function Home() {
           <div className="stat">
             <span className="stat-label">commits</span>
             <Counter
-              value={0}
+              value={commitCount}
               fontSize={32}
               fontWeight={600}
               duration={0.7}
