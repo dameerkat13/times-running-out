@@ -1,6 +1,7 @@
 const GITHUB_API = "https://api.github.com";
+const PER_PAGE = 100;
 const CACHE_KEY = "v0id_gh_cache_v1";
-const CACHE_TTL_MS = 1000 * 60 * 5;
+export const CACHE_TTL_MS = 1000 * 60 * 5;
 
 interface Commit {
   html_url: string;
@@ -62,19 +63,30 @@ export async function getCommits(
   }
 
   try {
-    const url = `${GITHUB_API}/repos/${username}/${repo}/commits`;
-    const res = await fetch(url);
+    const data: Commit[] = [];
 
-    if (!res.ok) {
-      throw new Error(`Github API error: ${res.status}`);
+    for (let page = 1; ; page++) {
+      const url = `${GITHUB_API}/repos/${username}/${repo}/commits?per_page=${PER_PAGE}&page=${page}`;
+      const res = await fetch(url);
+
+      if (!res.ok) {
+        throw new Error(`GitHub API error: ${res.status}`);
+      }
+
+      const batch: Commit[] = await res.json();
+      data.push(...batch);
+
+      if (batch.length < PER_PAGE) {
+        break;
+      }
     }
 
-    const data: Commit[] = await res.json();
-
     writeCache(key, data);
+
     return data;
   } catch (err) {
     console.warn(err);
+
     return [];
   }
 }
