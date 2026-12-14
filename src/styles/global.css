@@ -6,6 +6,27 @@
   font-display: swap;
 }
 
+@font-face {
+    font-family: "Monaspace Neon NF";
+    src: url("./MonaspiceNeNerdFont-Medium.otf")
+         format("opentype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+E000-F8FF, U+F0000-FFFFD;
+}
+
+code,
+pre,
+.nf {
+    font-family: "Monaspace Neon NF", ui-monospace, monospace;
+}
+
+#nerd-icon{
+    font-family: "Monaspace Neon NF", ui-monospace, monospace;
+  
+}
+
 :root {
   --black: #0b0b0d;
   --forest: #2b2d31;
@@ -108,4 +129,15 @@ a:hover {
 .div-small-content p {
   width: var(--content-width);
   margin: 0;
+}
+
+.nerd-icon {
+    font-family: "Monaspace Neon NF";
+    font-size: 24px;
+    color: var(--ivory);
+    transition: color 0.2s ease;
+}
+
+.nerd-icon:hover {
+    color: var(--tangerine);
 }
