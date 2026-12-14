@@ -1,5 +1,5 @@
-import Aamir from "../../assets/Celestial Hiker Engraving.png";
-import Dario from "../../assets/Weaver.jpeg";
+import Aamir from "../../assets/Images/Celestial Hiker Engraving.png";
+import Dario from "../../assets/Images/Weaver.jpeg";
 
 export interface Person {
     id: number;

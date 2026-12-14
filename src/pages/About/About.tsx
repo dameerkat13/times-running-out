@@ -1,7 +1,7 @@
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
 import "./About.css";
-import Aamir from "../../assets/Celestial Hiker Engraving.png";
-import Dario from "../../assets/Weaver.jpeg";
+import Aamir from "../../assets/Images/Celestial Hiker Engraving.png";
+import Dario from "../../assets/Images/Weaver.jpeg";
 import { Link } from "react-router-dom";
 export default function About() {
   return (

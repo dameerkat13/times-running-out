@@ -44,6 +44,16 @@ export default function Navbar() {
           <NavLink to="/about">About</NavLink>
         </li>
       </ul>
+      <ul className="navbar-symbols">
+        <li>
+          <NavLink to="/" end>
+            Home
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/about">About</NavLink>
+        </li>
+      </ul>
     </nav>
   );
 }

@@ -14,14 +14,16 @@
   border-bottom: 1px solid var(--tangerine);
 }
 
-@container (max-width: 32rem) {
-  .navbar-brand {
-    display: none;
-  }
-}
-
 .navbar-links {
   display: flex;
+  gap: 1.5rem;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-symbols {
+  display: none;
   gap: 1.5rem;
   margin: 0 0 0 auto;
   padding: 0;
@@ -31,6 +33,18 @@
 .navbar a {
   position: relative;
   text-decoration: none;
+}
+
+@container (max-width: 32rem) {
+  .navbar-brand {
+    display: none;
+  }
+  .navbar-links {
+    display: none;
+  }
+  .navbar-symbols {
+    display: flex;
+  }
 }
 
 .navbar a::after {
