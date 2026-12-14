@@ -1,7 +1,7 @@
 import "./NavBar.css";
 import { NavLink } from "react-router-dom";
 import SplitFlapText from "../SplitFlapText/SplitFlapText";
-import {NerdIcon} from "../../assets/Icons/NerdIcon";
+import { NerdIcon } from "../../assets/Icons/NerdIcon";
 
 export default function Navbar() {
   return (
@@ -52,7 +52,9 @@ export default function Navbar() {
           </NavLink>
         </li>
         <li>
-          <NavLink to="/about"><NerdIcon glyph={"\uf129"} /></NavLink>
+          <NavLink to="/about">
+            <NerdIcon glyph={"\uf129"} />
+          </NavLink>
         </li>
       </ul>
     </nav>
