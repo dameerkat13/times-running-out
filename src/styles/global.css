@@ -7,29 +7,27 @@
 }
 
 @font-face {
-    font-family: "Monaspace Neon NF";
-    src: url("./MonaspiceNeNerdFont-Medium.otf")
-         format("opentype");
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-    unicode-range: U+E000-F8FF, U+F0000-FFFFD;
+  font-family: "Monaspace Neon NF";
+  src: url("./MonaspiceNeNerdFont-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+E000-F8FF, U+F0000-FFFFD;
 }
 
 code,
 pre,
 .nf {
-    font-family: "Monaspace Neon NF", ui-monospace, monospace;
+  font-family: "Monaspace Neon NF", ui-monospace, monospace;
 }
 
 .nf {
-   font-size: 1.5rem;
-   line-height: 1;
+  font-size: 1.5rem;
+  line-height: 1;
 }
 
-#nerd-icon{
-    font-family: "Monaspace Neon NF", ui-monospace, monospace;
-  
+#nerd-icon {
+  font-family: "Monaspace Neon NF", ui-monospace, monospace;
 }
 
 :root {
@@ -57,13 +55,13 @@ body {
 }
 
 #root {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 main {
-    flex: 1;
+  flex: 1;
 }
 
 button,
@@ -137,12 +135,12 @@ a:hover {
 }
 
 .nerd-icon {
-    font-family: "Monaspace Neon NF";
-    font-size: 24px;
-    color: var(--ivory);
-    transition: color 0.2s ease;
+  font-family: "Monaspace Neon NF";
+  font-size: 24px;
+  color: var(--ivory);
+  transition: color 0.2s ease;
 }
 
 .nerd-icon:hover {
-    color: var(--tangerine);
+  color: var(--tangerine);
 }
