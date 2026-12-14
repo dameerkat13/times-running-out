@@ -22,6 +22,11 @@ pre,
     font-family: "Monaspace Neon NF", ui-monospace, monospace;
 }
 
+.nf {
+   font-size: 1.5rem;
+   line-height: 1;
+}
+
 #nerd-icon{
     font-family: "Monaspace Neon NF", ui-monospace, monospace;
   
