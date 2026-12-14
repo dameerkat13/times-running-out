@@ -2,7 +2,11 @@ import { useEffect, useState } from "react";
 
 import Counter from "../../components/Counter/Counter";
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
-import { getCommits, getNumCommits } from "../../hooks/commitCount";
+import {
+  CACHE_TTL_MS,
+  getCommits,
+  getNumCommits,
+} from "../../hooks/commitCount";
 
 import "./Home.css";
 
@@ -11,13 +15,32 @@ export default function Home() {
 
   useEffect(() => {
     let cancelled = false;
+    let timeout: ReturnType<typeof setTimeout>;
 
-    getCommits("dameerkat13", "times-running-out").then((commits) => {
-      if (!cancelled) {
+    const refresh = async () => {
+      console.log("refresh start", new Date().toISOString());
+      const commits = await getCommits("dameerkat13", "times-running-out");
+
+      if (cancelled) {
+        console.log("fetched", commits.length, "cancelled:", cancelled);
+        return;
+      }
+
+      if (commits.length > 0) {
         setCommitCount(getNumCommits(commits));
       }
-    });
+
+      timeout = setTimeout(refresh, CACHE_TTL_MS + 1000);
+    };
+
+    refresh();
+
+    return () => {
+      cancelled = true;
+      clearTimeout(timeout);
+    };
   }, []);
+
   return (
     <>
       <div className="div-page-heading">
