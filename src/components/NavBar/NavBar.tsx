@@ -37,9 +37,7 @@ export default function Navbar() {
       </div>
       <ul className="navbar-links">
         <li>
-          <NavLink to="/" end>
-            Home
-          </NavLink>
+          <NavLink to="/" end>Home</NavLink>
         </li>
         <li>
           <NavLink to="/projects">Projects</NavLink>
@@ -52,6 +50,11 @@ export default function Navbar() {
         <li id="nerd-icon">
           <NavLink to="/" end>
             <NerdIcon glyph={"\u{F02DC}"} />
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/projects">
+            <NerdIcon glyph={"\ueae9"}></NerdIcon>
           </NavLink>
         </li>
         <li>

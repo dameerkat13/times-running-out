@@ -34,33 +34,27 @@ export default function Footer() {
             }}
             intro
           />
-          <p>Created by a Nitwit.</p>
         </div>
 
         <div className="footer-right">
           <ul className="footer-links">
-            <li>
-              <NavLink to="/" end>
-                Home
-              </NavLink>
-            </li>
-            <li>
-              <NavLink to="/about">About</NavLink>
-            </li>
+            <a
+              href="https://github.com/dameerkat13/times-running-out"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub <NerdIcon glyph={"\uea84"}></NerdIcon>
+            </a>
           </ul>
 
           <ul className="footer-symbols">
-            <li id="nerd-icon">
-              <NavLink to="/" end>
-                <NerdIcon glyph={"\u{F02DC}"} />
-              </NavLink>
-            </li>
-            <li>
-              <NavLink to="/about">
-                <NerdIcon glyph={"\uf129"} />
-              </NavLink>
-            </li>
-          </ul>
+            <a
+              href="https://github.com/dameerkat13/times-running-out"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <NerdIcon glyph={"\uea84"}></NerdIcon>
+            </a></ul>
         </div>
       </div>
 
