@@ -9,7 +9,7 @@
 
 WORK IN PROGRESS.
 
-## Structure
+## Basic Structure
 
 ```text
 src/
