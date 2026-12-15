@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { NavLink } from "react-router-dom";
 
 import Counter from "../../components/Counter/Counter";
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
@@ -7,8 +8,10 @@ import {
   getCommits,
   getNumCommits,
 } from "../../hooks/commitCount";
+import { NerdIcon } from "../../assets/Icons/NerdIcon";
 
 import "./Home.css";
+//import Stopwatch from "../Stopwatch/Stopwatch";
 
 export default function Home() {
   const [commitCount, setCommitCount] = useState(0);
@@ -114,6 +117,35 @@ export default function Home() {
             />
             <span className="stat-sub">completed</span>
           </div>
+        </div>
+      </div>
+
+      <div className="div-body-1 div-projects">
+        <div className="div-small-content div-project-card">
+          <NerdIcon glyph={"\u{f520}"} />
+          <h2>Stopwatch</h2>
+          <p className="card-description">A simple stopwatch.</p>
+          <NavLink to="/stopwatch" target="_blank" rel="noopener noreferrer">
+            View project →
+          </NavLink>
+        </div>
+
+        <div className="div-small-content div-project-card">
+          <NerdIcon glyph={"\u{f520}"} />
+          <h2>Stopwatch</h2>
+          <p className="card-description">A simple stopwatch.</p>
+          <NavLink to="/stopwatch" target="_blank" rel="noopener noreferrer">
+            View project →
+          </NavLink>
+        </div>
+
+        <div className="div-small-content div-project-card">
+          <NerdIcon glyph={"\u{f520}"} />
+          <h2>Stopwatch</h2>
+          <p className="card-description">A simple stopwatch.</p>
+          <NavLink to="/stopwatch" target="_blank" rel="noopener noreferrer">
+            View project →
+          </NavLink>
         </div>
       </div>
     </>
