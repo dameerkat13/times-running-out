@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink } from "react-router-dom";
+//import { NavLink } from "react-router-dom";
 
 import Counter from "../../components/Counter/Counter";
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
@@ -8,7 +8,7 @@ import {
   getCommits,
   getNumCommits,
 } from "../../hooks/commitCount";
-import { NerdIcon } from "../../assets/Icons/NerdIcon";
+//import { NerdIcon } from "../../assets/Icons/NerdIcon";
 
 import "./Home.css";
 //import Stopwatch from "../Stopwatch/Stopwatch";
