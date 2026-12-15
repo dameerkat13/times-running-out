@@ -125,18 +125,14 @@ export default function Home() {
           <NerdIcon glyph={"\u{f520}"} />
           <h2>Stopwatch</h2>
           <p className="card-description">A simple stopwatch.</p>
-          <NavLink to="/stopwatch" target="_blank" rel="noopener noreferrer">
-            View project →
-          </NavLink>
+          <NavLink to="/stopwatch">View project →</NavLink>
         </div>
 
         <div className="div-small-content div-project-card">
           <NerdIcon glyph={"\u{f520}"} />
           <h2>Stopwatch</h2>
           <p className="card-description">A simple stopwatch.</p>
-          <NavLink to="/stopwatch" target="_blank" rel="noopener noreferrer">
-            View project →
-          </NavLink>
+          <NavLink to="/stopwatch">View project →</NavLink>
         </div>
 
         <div className="div-small-content div-project-card">
