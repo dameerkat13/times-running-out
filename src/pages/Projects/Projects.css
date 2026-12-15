@@ -1,0 +1,19 @@
+#StopWatch {
+  position: relative;
+  isolation: isolate;
+}
+
+#StopWatch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../../assets/Images/StopWatch.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.35;
+}
+
+
+

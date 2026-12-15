@@ -1,6 +1,7 @@
 import SplitFlapText from "../../components/SplitFlapText/SplitFlapText";
 import { NavLink } from "react-router-dom";
 import { NerdIcon } from "../../assets/Icons/NerdIcon";
+import "./Projects.css"
 
 export default function Projects() {
   return (
@@ -34,7 +35,7 @@ export default function Projects() {
       </div>
 
       <div className="div-body-1 div-projects">
-        <div className="div-small-content div-project-card">
+        <div id="StopWatch" className="div-small-content div-project-card" >
           <NerdIcon glyph={"\u{f520}"} />
           <h2>Stopwatch</h2>
           <p className="card-description">A simple stopwatch.</p>
