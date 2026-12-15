@@ -1,7 +1,7 @@
 const GITHUB_API = "https://api.github.com";
 const PER_PAGE = 100;
 const CACHE_KEY = "v0id_gh_cache_v1";
-export const CACHE_TTL_MS = 1000 * 60 * 5;
+export const CACHE_TTL_MS = 1000 * 60 * 30;
 
 interface Commit {
   html_url: string;
