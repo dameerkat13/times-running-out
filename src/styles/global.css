@@ -154,28 +154,3 @@ a:hover {
   font-size: 0.75rem;
   color: color-mix(in srgb, var(--ivory) 60%, transparent);
 }
-
-.div-projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(13rem, 100%), 1fr));
-}
-
-.div-project-card {
-  gap: 0.5rem;
-}
-
-.div-project-card h2 {
-  margin: 0;
-}
-
-.div-project-card .nf {
-  font-size: 2rem;
-}
-
-.div-project-card a {
-  text-decoration: none;
-}
-
-.card-description {
-  font-size: 0.875rem;
-}
