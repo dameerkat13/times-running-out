@@ -79,6 +79,10 @@ a:hover {
   color: var(--tangerine);
 }
 
+h1 {
+  color: var(--ivory);
+}
+
 .background {
   position: fixed;
   inset: 0;
@@ -97,7 +101,8 @@ a:hover {
 }
 
 .div-page-heading,
-.div-body-1 {
+.div-body-1,
+.div-body-2 {
   width: var(--content-width);
   margin-inline: auto;
 }
@@ -108,11 +113,20 @@ a:hover {
   margin-block: 4rem;
 }
 
+.div-body-1,
+.div-body-2 {
+  gap: 1rem;
+  margin-block: 0 1rem;
+}
+
 .div-body-1 {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-block: 0 1rem;
+}
+
+.div-body-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .div-small-content {
@@ -153,4 +167,10 @@ a:hover {
   justify-content: center;
   font-size: 0.75rem;
   color: color-mix(in srgb, var(--ivory) 60%, transparent);
+}
+
+@media (max-width: 45rem) {
+  .div-body-2 {
+    grid-template-columns: 1fr;
+  }
 }

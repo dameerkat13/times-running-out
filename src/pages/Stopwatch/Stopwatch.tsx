@@ -31,6 +31,17 @@ export default function Stopwatch() {
           intro
         />
       </div>
+
+      <div className="div-body-2">
+        <div className="div-small-content">
+          <p>Left column</p>
+        </div>
+        <div className="div-small-content">
+          <p>Right column</p>
+        </div>
+      </div>
+
+      
     </>
   );
 }
