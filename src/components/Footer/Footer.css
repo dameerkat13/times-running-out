@@ -29,7 +29,7 @@
   list-style: none;
 }
 
-@container (max-width: 32rem) {
+@container (max-width: 31rem) {
   .footer-left {
     display: none;
   }
