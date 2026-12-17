@@ -1,3 +1,4 @@
+/* Fonts */
 @font-face {
   font-family: "Monaspace Neon Frozen";
   src: url("./MonaspaceNeon-Medium.woff2") format("woff2");
@@ -15,21 +16,7 @@
   unicode-range: U+E000-F8FF, U+F0000-FFFFD;
 }
 
-code,
-pre,
-.nf {
-  font-family: "Monaspace Neon NF", ui-monospace, monospace;
-}
-
-.nf {
-  font-size: 1.5rem;
-  line-height: 1;
-}
-
-#nerd-icon {
-  font-family: "Monaspace Neon NF", ui-monospace, monospace;
-}
-
+/* Design tokens */
 :root {
   --black: #0b0b0d;
   --forest: #2b2d31;
@@ -38,12 +25,14 @@ pre,
   --forest-bg: color-mix(in srgb, var(--forest) 75%, transparent);
   --radius: 5px;
   --content-width: 80%;
+  --ivory-muted: color-mix(in srgb, var(--ivory) 60%, transparent);
+  --font-text: "Monaspace Neon Frozen", monospace;
+  --font-icons: "Monaspace Neon NF", ui-monospace, monospace;
 }
 
+/* Base and typography */
 html,
-body,
-#root {
-  min-height: 100%;
+body {
   margin: 0;
 }
 
@@ -51,17 +40,7 @@ body {
   min-height: 100dvh;
   background-color: var(--black);
   color: var(--ivory);
-  font-family: "Monaspace Neon Frozen", monospace;
-}
-
-#root {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-main {
-  flex: 1;
+  font-family: var(--font-text);
 }
 
 button,
@@ -69,6 +48,13 @@ input,
 textarea,
 select {
   font-family: inherit;
+}
+
+code,
+pre,
+.nf,
+#nerd-icon {
+  font-family: var(--font-icons);
 }
 
 a {
@@ -79,8 +65,19 @@ a:hover {
   color: var(--tangerine);
 }
 
-h1 {
-  color: var(--ivory);
+/* App shell */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.content {
+  position: relative;
 }
 
 .background {
@@ -96,13 +93,9 @@ h1 {
   height: 100%;
 }
 
-.content {
-  position: relative;
-}
-
+/* Page layout */
 .div-page-heading,
-.div-body-1,
-.div-body-2 {
+.div-body-1 {
   width: var(--content-width);
   margin-inline: auto;
 }
@@ -113,22 +106,36 @@ h1 {
   margin-block: 4rem;
 }
 
-.div-body-1,
-.div-body-2 {
+.div-body-1 {
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-block: 0 1rem;
 }
 
-.div-body-1 {
+.div-columns {
   display: flex;
   flex-wrap: wrap;
+  gap: 1rem;
+  width: var(--content-width);
+  margin: 0 auto 1rem;
 }
 
 .div-body-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: 1rem;
+  min-width: 0;
 }
 
+@media (max-width: 45rem) {
+  .div-body-2 {
+    flex-basis: 100%;
+  }
+}
+
+/* Cards */
 .div-small-content {
   box-sizing: border-box;
   flex: 1 1 15rem;
@@ -148,6 +155,22 @@ h1 {
   margin: 0;
 }
 
+.stat-label,
+.stat-sub,
+.card-description {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--ivory-muted);
+}
+
+/* Icons */
+.nf {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
 .nerd-icon {
   font-family: "Monaspace Neon NF";
   font-size: 24px;
@@ -157,20 +180,4 @@ h1 {
 
 .nerd-icon:hover {
   color: var(--tangerine);
-}
-
-.stat-label,
-.stat-sub,
-.card-description {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.75rem;
-  color: color-mix(in srgb, var(--ivory) 60%, transparent);
-}
-
-@media (max-width: 45rem) {
-  .div-body-2 {
-    grid-template-columns: 1fr;
-  }
 }
