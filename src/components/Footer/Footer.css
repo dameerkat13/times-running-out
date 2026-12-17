@@ -4,7 +4,7 @@
     color: var(--ivory);
     border-top: 1px solid var(--tangerine);
 
-    padding: 30px 40px;
+    padding: 1rem 2rem;
     box-sizing: border-box;
 
     margin-top: auto;
@@ -29,7 +29,7 @@
   list-style: none;
 }
 
-@container (max-width: 31rem) {
+@container (max-width: 32rem) {
   .footer-left {
     display: none;
   }
